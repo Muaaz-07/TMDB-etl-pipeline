@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+primaryColor = "#E85D4F"
+backgroundColor = "#101010"
+secondaryBackgroundColor = "#202020"
+textColor = "#F2F2F2"
+font = "sans serif"
+blueColor = "#C7C7C7"
+yellowColor = "#C7C7C7"
+violetColor = "#C7C7C7"
